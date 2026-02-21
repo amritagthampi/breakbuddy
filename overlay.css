@@ -1,0 +1,30 @@
+#breakOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999999;
+  font-family: Arial, sans-serif;
+}
+
+.overlayContent {
+  text-align: center;
+}
+
+#countdown {
+  font-size: 60px;
+  margin: 20px 0;
+}
+
+button {
+  padding: 12px 20px;
+  margin: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
